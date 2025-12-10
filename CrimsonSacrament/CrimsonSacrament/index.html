@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <title>赤红圣餐 (The Crimson Sacrament)</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            /* 防止出现滚动条 */
+        }
+
+        canvas {
+            border: 2px solid #4a0d0d;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.9);
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+</head>
+
+<body>
+    <div id="game-container"></div>
+
+    <script src="src/entities/Player.js"></script>
+    <script src="src/entities/Weapon.js"></script>
+    <script src="src/entities/Enemy.js"></script>
+    <script src="src/entities/Soul.js"></script>
+    <script src="src/entities/Projectile.js"></script>
+    <script src="src/entities/EnemyShooter.js"></script>
+    <script src="src/entities/DamageText.js"></script>
+    <script src="src/entities/Potion.js"></script>
+    <script src="src/scenes/BootScene.js"></script>
+    <script src="src/scenes/UIScene.js"></script>
+    <script src="src/scenes/Preloader.js"></script>
+    <script src="src/scenes/MainMenu.js"></script>
+    <script src="src/scenes/GameScene.js"></script>
+
+    <script src="src/main.js"></script>
+</body>
+
+</html>

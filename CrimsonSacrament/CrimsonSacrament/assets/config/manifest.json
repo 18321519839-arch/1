@@ -1,0 +1,58 @@
+{
+  "sprites": [
+    {
+      "key": "bg_ground",
+      "path": "assets/images/ground.png"
+    },
+    {
+      "key": "weapon_sword",
+      "path": "assets/images/weapon_sword.png"
+    },
+    {
+      "key": "pickup_soul",
+      "path": "assets/images/soul.png"
+    },
+    {
+      "key": "enemy_cultist",
+      "path": "assets/images/enemy_cultist.png"
+    },
+    {
+      "key": "bullet_dark",
+      "path": "assets/images/bullet_dark.png"
+    }
+  ],
+  "spriteSheets": [
+    {
+      "key": "player_warrior",
+      "path": "assets/sprites/player_priest.png",
+      "frameWidth": 256,
+      "frameHeight": 256
+    }
+  ],
+  "audio": [
+    {
+      "key": "sfx_attack",
+      "path": "assets/audio/attack.mp3"
+    },
+    {
+      "key": "sfx_hit",
+      "path": "assets/audio/hit.mp3"
+    },
+    {
+      "key": "sfx_die",
+      "path": "assets/audio/die.mp3"
+    },
+    {
+      "key": "sfx_collect",
+      "path": "assets/audio/collect.mp3"
+    },
+    {
+      "key": "sfx_levelup",
+      "path": "assets/audio/levelup.mp3"
+    },
+    {
+      "key": "sfx_kick",
+      "path": "assets/audio/kick.mp3"
+    }
+  ]
+}

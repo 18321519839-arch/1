@@ -1,0 +1,51 @@
+{
+  "player": {
+    "warrior": {
+      "name": "Klaus",
+      "maxHealth": 100,
+      "baseSpeed": 200,
+      "runSpeed": 350,
+      "maxStamina": 100,
+      "staminaDrain": 0.5,
+      "staminaRegen": 2.0,
+      "weapon": {
+        "modes": {
+          "light": {
+            "damage": 15,
+            "cooldown": 250,
+            "knockback": 150,
+            "range": 60,
+            "color": 16777215
+          },
+          "heavy": {
+            "damage": 50,
+            "cooldown": 800,
+            "knockback": 400,
+            "range": 80,
+            "color": 16711680
+          },
+          "transform": {
+            "damage": 60,
+            "radius": 120,
+            "knockback": 500,
+            "chargeTime": 500
+          }
+        }
+      }
+    }
+  },
+  "enemies": {
+    "skeleton": {
+      "hp": 30,
+      "speed": 60,
+      "damage": 10
+    },
+    "cultist": {
+      "hp": 20,
+      "speed": 40,
+      "damage": 15,
+      "attackRange": 300,
+      "attackRate": 2000
+    }
+  }
+}
